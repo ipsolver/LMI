@@ -120,10 +120,12 @@
           </p>
 
           <div class="border">
+          <p class="text-gray-500"><span aria-hidden="true">*</span> Required fields</p>
 
-            <label>Title</label>
+
+            <label for = "title">Title <span aria-hidden="true">*</span></label>
             <div class="form-group">
-              <select class="custom-select" id="title">
+              <select class="custom-select" id="title" required>
                 <option value="? string: ?"></option>
                 <option value="Mr">Mr</option>
                 <option value="Mrs">Mrs</option>
@@ -138,19 +140,19 @@
               </select>
             </div>
 
-            <label>First Name</label>
+            <label for = "first">First Name <span aria-hidden="true">*</span></label>
             <div class="form-group">
-              <input type="text" id="first" class="form-control" autocomplete="off">
+              <input type="text" id="first" class="form-control" autocomplete="off" required>
             </div>
 
-            <label>Last Name</label>
+            <label for = "last">Last Name <span aria-hidden="true">*</span></label>
             <div class="form-group">
-              <input type="text" id="last" class="form-control" autocomplete="off" maxlength="40">
+              <input type="text" id="last" class="form-control" autocomplete="off" maxlength="40" required>
             </div>
 
-            <label>Email Address</label>
+            <label for = "email">Email Address <span aria-hidden="true">*</span></label>
             <div class="form-group">
-              <input type="text" id="email" class="form-control" autocomplete="off">
+              <input type="text" id="email" class="form-control" autocomplete="off" required>
             </div>
 
             <div class="custom-control custom-checkbox form-group">
@@ -158,23 +160,30 @@
               <label class="custom-control-label signup" for="signup">Signup to our newsletter</label>
             </div>
 
-            <p>Please indicate your shipping option preferences by selecting the relevant option</p>
+            <fieldset class="form-group">
+              <legend>Please indicate your shipping option preferences</legend>
 
-            <div class=" form-group">
               <div class="custom-control custom-radio">
-                <input type="radio" id="customRadio1" name="customRadio" class="custom-control-input">
-                <label class="custom-control-label" for="customRadio1">Standard 10 to 14 days</label>
-              </div>
-              <div class="custom-control custom-radio">
-                <input type="radio" id="customRadio2" name="customRadio" class="custom-control-input">
-                <label class="custom-control-label" for="customRadio2">Priority 7 to 10 days</label>
+                <input type="radio" id="customRadio1" name="shipping" class="custom-control-input">
+                <label class="custom-control-label" for="customRadio1">
+                  Standard 10 to 14 days
+                </label>
               </div>
 
               <div class="custom-control custom-radio">
-                <input type="radio" id="customRadio3" name="customRadio" class="custom-control-input">
-                <label class="custom-control-label" for="customRadio3">3 workings days</label>
+                <input type="radio" id="customRadio2" name="shipping" class="custom-control-input">
+                <label class="custom-control-label" for="customRadio2">
+                  Priority 7 to 10 days
+                </label>
               </div>
+
+            <div class="custom-control custom-radio">
+              <input type="radio" id="customRadio3" name="shipping" class="custom-control-input">
+              <label class="custom-control-label" for="customRadio3">
+                3 working days
+              </label>
             </div>
+          </fieldset>
 
             <p>By creating an account, you acknowledge that you're aware that your personal data will be used in line with our <a href="#">Privacy Policy</a>. View our <a href="#">Customer Data Promise</a> for more information.</p>
 

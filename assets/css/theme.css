@@ -4416,7 +4416,7 @@ input[type=submit].btn-block {
 
 .nav-tabs .nav-item.show .nav-link,
 .nav-tabs .nav-link.active {
-	color: #ff6f61;
+	color: #ff1500;
 	background-color: transparent;
 	border-color: #bababa #bababa transparent
 }
@@ -4428,7 +4428,7 @@ input[type=submit].btn-block {
 .nav-pills .nav-link.active,
 .nav-pills .show>.nav-link {
 	color: #fff;
-	background-color: #ff6f61
+	background-color: #000
 }
 
 .nav-fill .nav-item {
@@ -4828,7 +4828,7 @@ input[type=submit].btn-block {
 .navbar-light .navbar-nav .nav-link.active,
 .navbar-light .navbar-nav .nav-link.show,
 .navbar-light .navbar-nav .show>.nav-link {
-	color: #ff6f61
+	color: #000000
 }
 
 .navbar-light .navbar-toggler {
@@ -13114,7 +13114,7 @@ button.bg-dark:hover {
 }
 
 .text-primary {
-	color: #ff6f61!important
+	color: green!important
 }
 
 a.text-primary:focus,
@@ -14779,16 +14779,16 @@ a.card-img-overlay:hover {
 }
 
 .nav-link.active {
-	color: #ff6f61
+	color: black
 }
 
 .nav-link.active:focus,
 .nav-link.active:hover {
-	color: #ff6f61
+	color: black
 }
 
 .nav-link:hover {
-	color: #ff6f61
+	color: black
 }
 
 .nav-link.active {
@@ -14801,7 +14801,7 @@ a.card-img-overlay:hover {
 	left: .75rem;
 	right: .75rem;
 	bottom: .25rem;
-	border-top: 1px solid #ff6f61
+	border-top: 1px solid black
 }
 
 .nav-unstyled .nav-link.active::before {
@@ -16335,7 +16335,7 @@ ul {
 }
 
 .text-gray-350 {
-	color: #a6a6a6!important
+	color: #1c1515!important
 }
 
 .text-gray-350[href]:hover {
